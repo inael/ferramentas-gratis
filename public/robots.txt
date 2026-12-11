@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ferramentas-gratis.pages.dev/sitemap.xml
+Sitemap: https://ferramentas-gratis.vercel.app/sitemap.xml

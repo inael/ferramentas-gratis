@@ -217,7 +217,7 @@ export default function Home() {
     name: 'Ferramentas Gratis Online',
     description:
       'Colecao com 21 ferramentas online 100% gratuitas que funcionam direto no navegador.',
-    url: 'https://ferramentas-gratis.pages.dev',
+    url: 'https://ferramentas-gratis.vercel.app',
   }
 
   return (
