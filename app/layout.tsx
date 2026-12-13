@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://ferramentas.itbooster.com.br'),
   title: 'Ferramentas Gratis Online - 21 Utilitarios Sem Cadastro',
   description:
     'Colecao com 21 ferramentas online 100% gratuitas: editor de imagens, PDF, calculadoras, gerador de senhas, QR Code, audio e muito mais. Tudo no navegador, sem instalar nada.',
