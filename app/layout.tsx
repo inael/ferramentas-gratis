@@ -36,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           name="google-site-verification"
           content="g2j9tWloBrGZ-oCb6MY8FrrmECMt99GC-n6wikiCKHE"
         />
+        <meta name="google-adsense-account" content="ca-pub-6549371812887411" />
         <script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-PWWWYZNG3G"
