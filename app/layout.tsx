@@ -23,6 +23,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'pt_BR',
   },
+  icons: { icon: '/favicon.svg' },
   alternates: {
     canonical: '/',
   },
